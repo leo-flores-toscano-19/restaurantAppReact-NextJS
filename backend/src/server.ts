@@ -13,6 +13,7 @@ import responseTimeRoutes from './routes/responseTime.routes';
 import promotionsRoutes from './routes/promotions.routes';
 import ticketStatusRoutes from './routes/ticketStatus.routes';
 import configurationRoutes from './routes/configuration.routes';
+import calendarRoutes from './routes/calendar.routes';
 
 const app = express();
 const PORT = process.env.PORT || 3001;
@@ -34,6 +35,7 @@ app.use('/api/responseTime', responseTimeRoutes);
 app.use('/api/promotions', promotionsRoutes);
 app.use('/api/ticketStatus', ticketStatusRoutes);
 app.use('/api/configuration', configurationRoutes);
+app.use('/api/calendar', calendarRoutes);
 
 // Health check
 app.get('/health', (req, res) => {
