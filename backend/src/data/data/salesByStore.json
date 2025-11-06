@@ -1,0 +1,54 @@
+{
+    "stores": [
+        {
+            "storeName": "Downtown Flagship",
+            "currentSales": 1250000,
+            "previousYearSales": 1180000,
+            "percentageChange": 5.93,
+            "transactions": 12500
+        },
+        {
+            "storeName": "Westside Mall",
+            "currentSales": 980000,
+            "previousYearSales": 950000,
+            "percentageChange": 3.16,
+            "transactions": 9800
+        },
+        {
+            "storeName": "Eastside Plaza",
+            "currentSales": 850000,
+            "previousYearSales": 820000,
+            "percentageChange": 3.66,
+            "transactions": 8500
+        },
+        {
+            "storeName": "Northside Center",
+            "currentSales": 720000,
+            "previousYearSales": 750000,
+            "percentageChange": -4.00,
+            "transactions": 7200
+        },
+        {
+            "storeName": "Southside Square",
+            "currentSales": 690000,
+            "previousYearSales": 650000,
+            "percentageChange": 6.15,
+            "transactions": 6900
+        },
+        {
+            "storeName": "Central Market",
+            "currentSales": 1100000,
+            "previousYearSales": 1050000,
+            "percentageChange": 4.76,
+            "transactions": 11000
+        },
+        {
+            "storeName": "Riverside Outlet",
+            "currentSales": 950000,
+            "previousYearSales": 920000,
+            "percentageChange": 3.26,
+            "transactions": 9500
+        }
+    ]
+}
+
