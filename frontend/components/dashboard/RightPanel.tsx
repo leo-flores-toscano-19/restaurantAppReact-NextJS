@@ -44,7 +44,7 @@ export const RightPanel = ({ currentView, onViewChange }: RightPanelProps) => {
         </div>
 
         {/* Section 4: Promos per Store */}
-        <div className="bg-gradient-to-r from-purple-100 to-pink-100 rounded-lg p-4 border border-purple-200">
+        <div className="bg-gradient-to-r from-purple-100 to-pink-100 rounded-lg p-4 mb-4 border border-purple-200">
           <h3 className="text-lg font-semibold mb-3 text-purple-800">Promos per Store</h3>
           <ul className="space-y-2">
             {promosItems.map((item) => (
@@ -62,6 +62,26 @@ export const RightPanel = ({ currentView, onViewChange }: RightPanelProps) => {
                 </button>
               </li>
             ))}
+          </ul>
+        </div>
+
+        {/* Section 5: About This App */}
+        <div className="bg-gradient-to-r from-indigo-100 to-blue-100 rounded-lg p-4 border border-indigo-200">
+          <h3 className="text-lg font-semibold mb-3 text-indigo-800">About</h3>
+          <ul className="space-y-2">
+            <li>
+              <button
+                onClick={() => onViewChange('aboutThisApp')}
+                className={`w-full flex items-center space-x-2 hover:bg-indigo-50 p-2 rounded transition-colors ${
+                  currentView === 'aboutThisApp'
+                    ? 'bg-indigo-200 text-indigo-900'
+                    : 'text-indigo-800'
+                }`}
+              >
+                <span>ℹ️</span>
+                <span>About This App</span>
+              </button>
+            </li>
           </ul>
         </div>
       </div>

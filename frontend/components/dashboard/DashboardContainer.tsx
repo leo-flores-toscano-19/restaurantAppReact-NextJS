@@ -15,6 +15,7 @@ import { PromosPerStoreView } from '../views/PromosPerStoreView'
 import { ActivePromotionsView } from '../views/ActivePromotionsView'
 import { PromoCalendarView } from '../views/PromoCalendarView'
 import { ChatView } from '../views/ChatView'
+import { AboutThisAppView } from '../views/AboutThisAppView'
 
 export const DashboardContainer = () => {
   const [currentView, setCurrentView] = useState('weeklyEvents')
@@ -69,6 +70,7 @@ export const DashboardContainer = () => {
         {currentView === 'promosPerStore' && <PromosPerStoreView />}
         {currentView === 'activePromotions' && <ActivePromotionsView />}
         {currentView === 'promoCalendar' && <PromoCalendarView />}
+        {currentView === 'aboutThisApp' && <AboutThisAppView />}
       </main>
 
       <RightPanel currentView={currentView} onViewChange={setCurrentView} />
